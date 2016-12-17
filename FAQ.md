@@ -1,0 +1,13 @@
+### The dapp crashed and it displays a red screen with an error message! What should I do!?
+
+First of all, thank you for testing our dapp! As a pioneer, you just stumbled upon a hidden bug!
+
+Please make a screenshot of the red screen containing the error and [open an issue](https://github.com/AkashaProject/Alpha/issues/new) describing how we can reproduce the error.
+
+### What is AETH?
+
+AETH is the test token we are using on our Ethereum test network. It does not have any value outside the purpose of testing the AKASHA dapp. 
+
+### How can I get AETH?
+
+You receive AETH when you create an identity on AKASHA.
