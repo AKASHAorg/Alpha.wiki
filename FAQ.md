@@ -6,9 +6,10 @@ Please make a screenshot of the red screen containing the error and [open an iss
 
 ### Where can I find the service logs?
 
-```
-inside AKASHA/logs folder
 
+The logs are inside the AKASHA/logs folder
+
+```
 %APPDATA% on Windows
 $XDG_CONFIG_HOME or ~/.config on Linux
 ~/Library/Application Support on macOS
