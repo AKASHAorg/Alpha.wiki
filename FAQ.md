@@ -7,7 +7,7 @@ Please make a screenshot of the red screen containing the error and [open an iss
 ### Where can I find the service logs?
 
 
-The logs are inside the AKASHA/logs folder
+The logs are located in the AKASHA/logs folder
 
 ```
 %APPDATA% on Windows
