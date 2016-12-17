@@ -4,6 +4,16 @@ First of all, thank you for testing our dapp! As a pioneer, you just stumbled up
 
 Please make a screenshot of the red screen containing the error and [open an issue](https://github.com/AkashaProject/Alpha/issues/new) describing how we can reproduce the error.
 
+### Where can I find the service logs?
+
+```
+inside AKASHA/logs folder
+
+%APPDATA% on Windows
+$XDG_CONFIG_HOME or ~/.config on Linux
+~/Library/Application Support on macOS
+```
+
 ### What is AETH?
 
 AETH is the test token we are using on our Ethereum test network. It does not have any value outside the purpose of testing the AKASHA dapp. 
