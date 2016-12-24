@@ -6,6 +6,18 @@ If the `IPFS` process is still in the list please force quit it and then restart
 
 In most cases this should fix it :)
 
+### How can I backup my identity and/or port it to another machine?
+
+You can find the Ethereum Identity Key(s) associated with your profile here:
+
+On Windows `C:/Users/%Your username%/AppData/Roaming/Ethereum/akasha-alpha/keystore`
+
+On Linux `~/.ethereum/akasha-alpha/keystore`
+
+On Mac `~/Users/%Your Username%/Library/Ethereum/akasha-alpha/keystore`
+
+If you want to port your identity on another computer, simply copy the Ethereum Identity Key in the corresponding directories described above. If things went smoothly, you should see your identity in the login screen the next time you start AKASHA.
+
 ### The dapp crashed and it displays a red screen with an error message! What should I do!?
 
 First of all, thank you for testing our dapp! As a pioneer, you just stumbled upon a hidden bug!
