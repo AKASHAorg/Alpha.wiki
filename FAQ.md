@@ -1,3 +1,11 @@
+###  I can’t get over the IPFS service in the welcome screen. AKASHA synchronises with Ethereum but IPFS can’t start, so I’m blocked. 
+
+After closing the AKASHA dapp, try to open "Activity Monitory" or "Task Manager" (depending on your OS) and search for `IPFS`. 
+
+If the `IPFS` process is still in the list please force quit it and then restart the AKASHA dapp.
+
+In most cases this should fix it :)
+
 ### The dapp crashed and it displays a red screen with an error message! What should I do!?
 
 First of all, thank you for testing our dapp! As a pioneer, you just stumbled upon a hidden bug!
