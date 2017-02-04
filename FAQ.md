@@ -18,9 +18,9 @@ On Mac `~/Users/%Your Username%/Library/Ethereum/akasha-alpha/keystore`
 
 If you want to port your identity on another computer, simply copy the Ethereum Identity Key in the corresponding directories described above. If things went smoothly, you should see your identity in the login screen the next time you start AKASHA.
 
-### What are the private chain HDD requirements and how long does it take to sync? 
+### What are the AKASHA chain HDD requirements & how long does it take to sync? 
 
-With the `-- fast` option the chainsize is ~200 Mb currently and it takes ~2-5 minutes to fully sync depending on your Internet connection and HDD.
+With the `-- fast` option enabled, the chainsize is currently around ~200 Mb and it takes ~2-5 minutes to fully sync depending on your Internet connection and HDD.
 
 ### Where can I find the chaindata directory?
 
