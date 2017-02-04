@@ -18,6 +18,20 @@ On Mac `~/Users/%Your Username%/Library/Ethereum/akasha-alpha/keystore`
 
 If you want to port your identity on another computer, simply copy the Ethereum Identity Key in the corresponding directories described above. If things went smoothly, you should see your identity in the login screen the next time you start AKASHA.
 
+### What are the private chain HDD requirements and how long does it take to sync? 
+
+With the `-- fast` option the chainsize is ~200 Mb currently and it takes ~2-5 minutes to fully sync depending on your Internet connection and HDD.
+
+### Where can I find the chaindata directory?
+
+The AKASHA chaindata is located here:
+
+On Windows `C:/Users/%Your username%/AppData/Roaming/Ethereum/akasha-alpha/geth/chaindata`
+
+On Linux `~/.ethereum/akasha-alpha/geth/chaindata`
+
+On Mac `~/Users/%Your Username%/Library/Ethereum/akasha-alpha/geth/chaindata`
+
 ### The dapp crashed and it displays a red screen with an error message! What should I do!?
 
 First of all, thank you for testing our dapp! As a pioneer, you just stumbled upon a hidden bug!
