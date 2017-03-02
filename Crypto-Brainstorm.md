@@ -1,1 +1,1 @@
-A small page for gathering big ideas that can turn into great experiments \o/
+A small page for gathering big ideas towards great experiments \o/
